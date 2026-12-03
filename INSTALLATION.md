@@ -1,30 +1,13 @@
 # Installation Guide
 This guide explains how to set up and run the Learner Segmentation and AI Recommendation project.
 
-## Quick Start
-
-```bash
-git clone https://github.com/tinmama/Learner-Segmentation-and-AI-Recommendation.git
-cd Learner-Segmentation-and-AI-Recommendation
-
-python -m venv venv
-venv\Scripts\activate
-
-pip install -r requirements.txt
-
-ollama pull phi3
-ollama serve
-
-streamlit run src/learnerprofile_dashboard.py
-```
-
 ---
 ## Prerequisites
 Before running the project, ensure the following software is installed:
 - Python 3.10 or later
 - Git
 - Ollama
-- Jupyter Notebook or VS Code
+- Jupyter Notebook
 - Visual Studio Code
 - Internet connection (for initial model download)
 ---
@@ -67,11 +50,13 @@ ollama
 ```
 ---
 ### 4. Download the Dataset
+
 Dataset Source:
+
 Student Learning Interaction Logs Dataset (Kaggle)
+
 https://www.kaggle.com/datasets/ziya07/student-learning-interaction-logs-dataset
-Place the dataset file in:
-```text
+
 Place the dataset in:
 
 ```text

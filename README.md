@@ -149,19 +149,46 @@ Learner-Segmentation-and-AI-Recommendation/
 - Ollama
 - Microsoft Phi-3 LLM
   
-## Installation
+### Quick Start
+
 ```bash
+# Clone the repository
+git clone https://github.com/tinmama/Learner-Segmentation-and-AI-Recommendation.git
+
+# Navigate to project folder
+cd Learner-Segmentation-and-AI-Recommendation
+
+# Create virtual environment
+python -m venv venv
+
+# Activate environment (Windows)
+venv\Scripts\activate
+
+# Install dependencies
 pip install -r requirements.txt
+
+# Download Phi-3 model
+ollama pull phi3
 ```
-### Run Dashboard
+
+1. Open `src/learnerprofile.ipynb`
+
+2. Run all notebook cells to generate:
+   - Learner_Segmentation_Results.csv
+   - Cluster_Profile.csv
+
+3. Start Ollama:
+
+```bash
+ollama serve
+```
+
+4. Launch the Streamlit dashboard:
+
 ```bash
 streamlit run src/learnerprofile_dashboard.py
 ```
-### Enable AI Recommendations
-```bash
-ollama pull phi3
-ollama serve
-```
+
 For detailed setup instructions, please refer to the [Installation Guide](INSTALLATION.md).
 
 ## Results
