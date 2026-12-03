@@ -172,6 +172,7 @@ The framework identified three meaningful learner segments:
 - Active Learners
 - Consistent Learners
 - High Achievers
+
 Although K=2 produced the highest silhouette score, K=3 was selected due to its comparable clustering quality and improved educational interpretability.
 
 ## Outputs

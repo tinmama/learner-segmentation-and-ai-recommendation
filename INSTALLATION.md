@@ -1,5 +1,23 @@
 # Installation Guide
 This guide explains how to set up and run the Learner Segmentation and AI Recommendation project.
+
+## Quick Start
+
+```bash
+git clone https://github.com/tinmama/Learner-Segmentation-and-AI-Recommendation.git
+cd Learner-Segmentation-and-AI-Recommendation
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+ollama pull phi3
+ollama serve
+
+streamlit run src/learnerprofile_dashboard.py
+```
+
 ---
 ## Prerequisites
 Before running the project, ensure the following software is installed:
@@ -7,11 +25,12 @@ Before running the project, ensure the following software is installed:
 - Git
 - Ollama
 - Jupyter Notebook or VS Code
+- Visual Studio Code
 - Internet connection (for initial model download)
 ---
 ## 1. Clone the Repository
 ```bash
-git clone https://github.com/tinmama /Learner-Segmentation-and-AI-Recommendation.git
+git clone https://github.com/tinmama/Learner-Segmentation-and-AI-Recommendation.git
 ```
 Navigate to the project folder:
 ```bash
@@ -47,17 +66,17 @@ streamlit
 ollama
 ```
 ---
-## 4. Download the Dataset
-Download the dataset from Kaggle:
-**Student Learning Interaction Logs Dataset**
+### 4. Download the Dataset
+Dataset Source:
+Student Learning Interaction Logs Dataset (Kaggle)
 https://www.kaggle.com/datasets/ziya07/student-learning-interaction-logs-dataset
 Place the dataset file in:
 ```text
-dataset/
-```
-Expected file:
+Place the dataset in:
+
 ```text
-student_learning_interaction_dataset.csv
+dataset/
+└── student_learning_interaction_dataset.csv
 ```
 ---
 ## 5. Run Learner Segmentation Analysis
@@ -158,23 +177,21 @@ After successful execution, the project generates:
 ## Project Workflow
 ```text
 Dataset
-   │
-   ▼
+↓
+Data Preprocessing
+↓
 Feature Engineering
-   │
-   ▼
+↓
 K-Means Clustering
-   │
-   ▼
-Validation
-   │
-   ▼
-Learner Profiles
-   │
-   ▼
-Dashboard
-   │
-   ▼
-AI Recommendations
-```
+↓
+Cluster Validation
+↓
+Learner Profiles & Risk Assessment
+↓
+Streamlit Dashboard
+↓
+AI Recommendations (Phi-3)
 
+### Notes
+The Microsoft Phi-3 model is executed locally through Ollama.
+No external AI service or API key is required for generating personalized recommendations.
