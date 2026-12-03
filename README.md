@@ -13,6 +13,9 @@ This project presents an integrated learning analytics framework that combines l
 
 An interactive Streamlit dashboard integrates the Microsoft Phi-3 Large Language Model (LLM) via Ollama to generate personalized learning recommendations, supporting data-driven educational interventions and learner success.
 
+## Framework Architecture
+!(figures/framework_architecture.png)
+
 ## Key Contributions
 - Developed a Learning Analytics Framework for learner segmentation using LMS interaction data.
 - Applied K-Means clustering to identify meaningful learner segments.
@@ -158,6 +161,13 @@ For detailed setup instructions, please refer to the [Installation Guide](INSTAL
 ## Results
 The proposed framework successfully identified three learner profiles, Active Learners, Consistent Learners, and High Achievers, based on LMS interaction data. Statistical validation demonstrated significant differences in engagement, participation, and performance characteristics across the identified segments. The resulting learner profiles enabled learner risk assessment and AI-powered personalized recommendation generation using the Microsoft Phi-3 LLM through Ollama.
 
+### Key Findings
+The framework identified three meaningful learner segments:
+- Active Learners
+- Consistent Learners
+- High Achievers
+Although K=2 produced the highest silhouette score, K=3 was selected due to its comparable clustering quality and improved educational interpretability.
+
 ## Outputs
 - Learner segmentation results (`Learner_Segmentation_Results.csv`)
 - Cluster profile summaries (`Cluster_Profile.csv`)
@@ -184,9 +194,6 @@ Future enhancements to this framework may include:
 - Applying additional cluster validation and stability assessment techniques to improve the robustness and reliability of learner segmentation results.
 - Exploring advanced Large Language Models (LLMs) and retrieval-augmented recommendation approaches to enhance the quality and contextual relevance of AI-generated recommendations.
 
-## License
-This repository is currently provided for academic and educational purposes only.
-No license has been applied at this stage. A suitable open-source license may be added in future releases.
 
 ## References
 1. Ziya. Student Learning Interaction Logs Dataset. Kaggle.
@@ -194,4 +201,5 @@ No license has been applied at this stage. A suitable open-source license may be
 3. MacQueen, J. (1967). Some Methods for Classification and Analysis of Multivariate Observations. Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability.
 4. Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825–2830.
 
-© 2026 Tin Ma Ma. All rights reserved.
+## License
+This project was developed for academic and educational purposes as part of graduate-level research. The source code and associated materials are provided for learning and evaluation purposes.
