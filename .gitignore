@@ -3,3 +3,9 @@ others/
 myrmenv/
 .venv/
 __pycache__/
+figures/learnerprofile.ipynb
+figures/learnerprofile.zip
+figures/AI_recommendation_activelearnerr_lrisk.png
+figures/AI_recommendation_consistentLearner_mrisk.png
+figures/AI_recommendation_highachiever_hrisk.png
+figures/AI_recommendation_highachiever_mrisk.png
