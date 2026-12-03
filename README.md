@@ -104,11 +104,6 @@ Learner-Segmentation-and-AI-Recommendation/
 │   ├── learnerprofile.ipynb
 │   └── learnerprofile_dashboard.py
 │
-├── reusablecode/                
-│   ├── feature_engineering.py
-│   ├── clustering.py
-│   └── validation.py
-│
 ├── figures/              
 │   
 └── models/             
@@ -124,7 +119,6 @@ Learner-Segmentation-and-AI-Recommendation/
 | `dataset/` | Original LMS interaction dataset |
 | `results/` | Generated clustering results and learner profiles |
 | `src/learnerprofile.py` | Complete learner segmentation workflow notebook |
-| `reusablecode/` | Reusable Python modules for Feature engineering, clustering, and validation |
 | `src/learnerprofile_dashboard.py` | Streamlit dashboard for learner profiles and AI recommendations |
 | `figures/` | Visualization figures and reports |
 | `models/` | Local Phi-3 LLM accessed via Ollama |
