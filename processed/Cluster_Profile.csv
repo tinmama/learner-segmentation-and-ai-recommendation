@@ -1,0 +1,4 @@
+Cluster,avg_interactions,avg_duration,avg_assignment_score,avg_quiz_score,avg_notes_taken,avg_forum_posts,avg_click_events,avg_video_completion,engagement_score,performance_score,participation_score
+0,8.34,31.17,78.06,73.1,0.57,1.54,30.24,68.12,23.25,75.58,44.0
+1,8.08,29.85,79.12,74.38,0.41,1.43,30.19,68.8,22.71,76.75,34.81
+2,7.78,29.45,80.21,75.25,0.53,1.56,28.05,68.77,21.76,77.73,42.09
