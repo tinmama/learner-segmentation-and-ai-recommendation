@@ -163,7 +163,7 @@ The Streamlit dashboard is implemented in:
 src/learnerprofile_dashboard.py
 ```
 
-For detailed setup instructions, please refer to the [Installation Guide](INSTALLATION.md).
+Detailed installation, dataset setup, notebook execution, and dashboard deployment instructions are available in [Installation Guide](INSTALLATION.md).
 
 ## Results
 The proposed framework successfully identified three learner profiles, Active Learners, Consistent Learners, and High Achievers, based on LMS interaction data. Statistical validation demonstrated significant differences in engagement, participation, and performance characteristics across the identified segments. The resulting learner profiles enabled learner risk assessment and AI-powered personalized recommendation generation using the Microsoft Phi-3 LLM through Ollama.
