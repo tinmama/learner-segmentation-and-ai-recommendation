@@ -14,7 +14,13 @@ This project presents an integrated learning analytics framework that combines l
 An interactive Streamlit dashboard integrates the Microsoft Phi-3 Large Language Model (LLM) via Ollama to generate personalized learning recommendations, supporting data-driven educational interventions and learner success.
 
 ## Framework Architecture
-!(figures/framework_architecture.png)
+<p align="center">
+  <img src="figures/framework_architecture.png" width="600">
+</p>
+
+<p align="center">
+  <em>Figure 1. Proposed Learning Analytics Framework.</em>
+</p>
 
 ## Key Contributions
 - Developed a Learning Analytics Framework for learner segmentation using LMS interaction data.
