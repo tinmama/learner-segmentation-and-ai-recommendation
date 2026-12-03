@@ -19,7 +19,7 @@ An interactive Streamlit dashboard integrates the Microsoft Phi-3 Large Language
 </p>
 
 <p align="center">
-  <em>Figure 1. Proposed Learning Analytics Framework.</em>
+  <em>Figure 1. Proposed Framework for for learner segmentation and AI-generated recommendations.</em>
 </p>
 
 ## Key Contributions
@@ -127,7 +127,7 @@ Learner-Segmentation-and-AI-Recommendation/
 | `requirements.txt` | Required Python packages |
 | `dataset/` | Original LMS interaction dataset |
 | `results/` | Generated clustering results and learner profiles |
-| `src/learnerprofile.py` | Complete learner segmentation workflow notebook |
+| `src/learnerprofile.ipynb` | Complete learner segmentation workflow notebook |
 | `src/learnerprofile_dashboard.py` | Streamlit dashboard for learner profiles and AI recommendations |
 | `figures/` | Visualization figures and reports |
 | `models/` | Local Phi-3 LLM accessed via Ollama |
@@ -155,7 +155,7 @@ pip install -r requirements.txt
 ```
 ### Run Dashboard
 ```bash
-streamlit run dashboard/learnerprofile_dashboard.py
+streamlit run src/learnerprofile_dashboard.py
 ```
 ### Enable AI Recommendations
 ```bash
