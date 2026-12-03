@@ -19,7 +19,7 @@ An interactive Streamlit dashboard integrates the Microsoft Phi-3 Large Language
 </p>
 
 <p align="center">
-  <em>Figure 1. Proposed Framework for for learner segmentation and AI-generated recommendations.</em>
+  <em>Figure 1. Proposed Framework for learner segmentation and AI-generated recommendations.</em>
 </p>
 
 ## Key Contributions
@@ -149,44 +149,18 @@ Learner-Segmentation-and-AI-Recommendation/
 - Ollama
 - Microsoft Phi-3 LLM
   
-### Quick Start
+## Reproducing the Analysis
 
-```bash
-# Clone the repository
-git clone https://github.com/tinmama/Learner-Segmentation-and-AI-Recommendation.git
+The complete learner segmentation workflow is implemented in:
 
-# Navigate to project folder
-cd Learner-Segmentation-and-AI-Recommendation
-
-# Create virtual environment
-python -m venv venv
-
-# Activate environment (Windows)
-venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Download Phi-3 model
-ollama pull phi3
+```text
+src/learnerprofile.ipynb
 ```
 
-1. Open `src/learnerprofile.ipynb`
+The Streamlit dashboard is implemented in:
 
-2. Run all notebook cells to generate:
-   - Learner_Segmentation_Results.csv
-   - Cluster_Profile.csv
-
-3. Start Ollama:
-
-```bash
-ollama serve
-```
-
-4. Launch the Streamlit dashboard:
-
-```bash
-streamlit run src/learnerprofile_dashboard.py
+```text
+src/learnerprofile_dashboard.py
 ```
 
 For detailed setup instructions, please refer to the [Installation Guide](INSTALLATION.md).
