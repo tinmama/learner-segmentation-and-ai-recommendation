@@ -104,19 +104,17 @@ Learner-Segmentation-and-AI-Recommendation/
 │    
 ├── dataset/                
 │     └── student_learning_interaction_dataset.csv 
-│       
-├── results/       
-│       ├── Learner_Segmentation_Results.csv
-│       └── Cluster_Profile.csv
 │
 ├── src/           
 │   ├── learnerprofile.ipynb
 │   └── learnerprofile_dashboard.py
+│  
+├── results/       
+│       ├── Learner_Segmentation_Results.csv
+│       └── Cluster_Profile.csv
 │
-├── figures/              
-│   
-└── models/             
-    └── phi3 (local via Ollama)
+└── figures/              
+
    ```
 ## Component Descriptions
 
