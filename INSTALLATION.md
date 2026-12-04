@@ -159,23 +159,6 @@ After successful execution, the project generates:
 - Interactive dashboard
 - AI-generated recommendations
 ---
-## Project Workflow
-```text
-Dataset
-↓
-Data Preprocessing
-↓
-Feature Engineering
-↓
-K-Means Clustering
-↓
-Cluster Validation
-↓
-Learner Profiles & Risk Assessment
-↓
-Streamlit Dashboard
-↓
-AI Recommendations (Phi-3)
 
 ### Notes
 The Microsoft Phi-3 model is executed locally through Ollama.
