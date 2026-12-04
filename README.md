@@ -124,11 +124,10 @@ Learner-Segmentation-and-AI-Recommendation/
 | `INSTALLATION.md` | Detailed installation and setup guide |
 | `requirements.txt` | Required Python packages |
 | `dataset/` | Original LMS interaction dataset |
-| `results/` | Generated clustering results and learner profiles |
 | `src/learnerprofile.ipynb` | Complete learner segmentation workflow notebook |
 | `src/learnerprofile_dashboard.py` | Streamlit dashboard for learner profiles and AI recommendations |
+| `results/` | Generated clustering results and learner profiles |
 | `figures/` | Visualization figures and reports |
-| `models/` | Local Phi-3 LLM accessed via Ollama |
 
 ## Dashboard Features
 - Learner profile and risk-level visualization
