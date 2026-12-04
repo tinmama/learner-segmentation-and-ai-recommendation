@@ -28,7 +28,7 @@ st.markdown("""
 
 
 # load data from learner segementation results after clustering
-df = pd.read_csv(r"processed\\Learner_Segmentation_Results.csv")
+df = pd.read_csv(r"results\\Learner_Segmentation_Results.csv")
 
 #st.write(df["Learner_Type"].value_counts())
 
