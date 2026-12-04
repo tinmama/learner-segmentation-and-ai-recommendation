@@ -90,6 +90,7 @@ results/Cluster_Profile.csv
 ## 6. Install Ollama
 Download Ollama:
 https://ollama.com/download
+
 Verify installation:
 ```bash
 ollama --version
